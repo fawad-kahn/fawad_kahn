@@ -5,7 +5,7 @@ export const projectsData = [
     title: "IZA Resort",
     description:
       "IZA Resorts is a responsive resort website featuring accommodation details, services, food menus, and an attractive interface designed to provide visitors with a smooth browsing experience across desktop and mobile devices.",
-    image: "../../public/izaresort.png",
+    image: "./izaresort.png",
     category: "landing",
     technologies: ["React.jsx", "Tailwind-CSS"],
     // github: "https://github.com/fawad-kahn/grocify",
