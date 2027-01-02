@@ -20,8 +20,8 @@
     --shadow: 0 10px 40px rgba(0, 0, 0, 0.4);
     --shadow-glow: 0 0 30px rgba(2, 245, 161, 0.15);
     --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-    --font-primary: 'Inter', sans-serif;
-    --font-display: 'Space Grotesk', sans-serif;
+    --font-primary: 'Inter Variable', 'Inter', sans-serif;
+    --font-display: 'Space Grotesk Variable', 'Space Grotesk', sans-serif;
 }
 
 /* Reset & Base */
@@ -42,7 +42,7 @@ body {
     color: var(--text);
     line-height: 1.6;
     overflow-x: hidden;
-    cursor: none;
+    cursor: auto; /* accessibility: never hide the real cursor */
 }
 
 ::selection {
@@ -2070,5 +2070,44 @@ section {
     .image-wrapper {
         width: 250px;
         height: 250px;
+    }
+}
+/* ============================================================
+   Accessibility fixes (added 2027-01-02)
+   - Keyboard focus outline restored
+   - Reduced-motion support
+   - Custom cursor hidden on touch / reduced-motion
+   ============================================================ */
+
+:focus-visible {
+    outline: 3px solid var(--primary) !important;
+    outline-offset: 3px;
+    border-radius: 4px;
+}
+
+@media (pointer: coarse) {
+    .cursor-dot,
+    .cursor-outline {
+        display: none !important;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+
+    html {
+        scroll-behavior: auto !important;
+    }
+
+    .cursor-dot,
+    .cursor-outline {
+        display: none !important;
     }
 }

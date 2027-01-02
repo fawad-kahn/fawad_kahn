@@ -8,7 +8,7 @@ export const projectsData = [
     image: "./izaresort.png",
     category: "landing",
     technologies: ["React.jsx", "Tailwind-CSS"],
-    // github: "https://github.com/fawad-kahn/grocify",
+    github: "https://github.com/fawad-kahn/iza_resort",
     demo: "https://iza-resort.vercel.app/",
   },
   {
@@ -19,7 +19,7 @@ export const projectsData = [
     image: "./grocify.jpeg",
     category: "ecommerce",
     technologies: ["React.jsx", "Tailwind-CSS"],
-    // github: "https://github.com/fawad-kahn/grocify",
+    github: "https://github.com/fawad-kahn/Grocify",
     demo: "https://grocify-gilt-mu.vercel.app/",
   },
   {
@@ -30,7 +30,7 @@ export const projectsData = [
     image: "./Shopsy.png",
     category: "ecommerce",
     technologies: ["React.jsx", "Tailwind-CSS"],
-    // github: "https://github.com/fawad-kahn/Shopsy-Online-Shopping-Website",
+    github: "https://github.com/fawad-kahn/Shopsy-Online-Shopping",
     demo: "https://shopsy-online-shopping.vercel.app/",
   },
   {
@@ -41,7 +41,7 @@ export const projectsData = [
     image: "./medical.png",
     category: "landing",
     technologies: ["React.jsx", "Vite", "Tailwind-CSS"],
-    // github: "https://github.com/fawad-kahn/medical-landing-page#",
+    github: "https://github.com/fawad-kahn/Medical-Landing-Page",
     demo: "https://medical-landing-page-ten.vercel.app/",
   },
   {
@@ -52,7 +52,7 @@ export const projectsData = [
     image: "./realestate.png",
     category: "web",
     technologies: ["React.jsx", "Tailwind-CSS"],
-    // github: "https://github.com/fawad-kahn/-Real-EstateHub",
+    github: "https://github.com/fawad-kahn/Real-EstateHub",
     demo: "https://real-estate-hub-beta-kohl.vercel.app/",
   },
 
@@ -64,7 +64,7 @@ export const projectsData = [
     image: "./swiggy.png",
     category: "web",
     technologies: ["React.jsx", "Tailwind-CSS"],
-    // github: "https://github.com/fawad-kahn/swiggy-clone",
+    github: "https://github.com/fawad-kahn/Swiggy-Clone",
     demo: "https://swiggy-clone-tawny-ten.vercel.app/",
   },
   {
@@ -75,7 +75,7 @@ export const projectsData = [
     image: "./brightly.png",
     category: "landing",
     technologies: ["HTML", "CSS"],
-    // github: "https://github.com/fawad-kahn/brightly-business",
+    github: "https://github.com/fawad-kahn/Brightly-Business",
     demo: "https://brightly-business.vercel.app/",
   },
   {
@@ -86,7 +86,7 @@ export const projectsData = [
     image: "./savory.png",
     category: "web",
     technologies: ["HTML", "CSS"],
-    // github: "https://github.com/fawad-kahn/Savory",
+    github: "https://github.com/fawad-kahn/Savory",
     demo: "https://savory-orpin.vercel.app/",
   },
 

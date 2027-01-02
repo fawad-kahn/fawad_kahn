@@ -72,13 +72,13 @@ export default function Hero() {
           {" "}
           <div className="hero-social" data-aos="fade-up" data-aos-delay="400">
             {" "}
-            <a href="https://github.com/fawad-kahn" target="_blank" className="social-link" title="GitHub">
+            <a href="https://github.com/fawad-kahn" target="_blank" rel="noopener noreferrer" className="social-link" title="GitHub">
               {" "}
               <i className="fab fa-github" />
               {" "}
             </a>
             {" "}
-            <a href="https://www.linkedin.com/in/fawad-kahn/" target="_blank" className="social-link" title="LinkedIn">
+            <a href="https://www.linkedin.com/in/fawad-kahn/" target="_blank" rel="noopener noreferrer" className="social-link" title="LinkedIn">
               {" "}
               <i className="fab fa-linkedin-in" />
               {" "}
@@ -90,7 +90,7 @@ export default function Hero() {
               {" "}
             </a>
             {" "}
-            <a href="https://wa.me/923315348543" target="_blank" className="social-link" title="WhatsApp">
+            <a href="https://wa.me/923315348543" target="_blank" rel="noopener noreferrer" className="social-link" title="WhatsApp">
               {" "}
               <i className="fab fa-whatsapp" />
               {" "}

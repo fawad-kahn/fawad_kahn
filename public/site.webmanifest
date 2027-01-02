@@ -1,0 +1,24 @@
+{
+  "name": "Fawad Khan | Full Stack MERN Developer",
+  "short_name": "Fawad Khan",
+  "description": "Portfolio of Fawad Khan, Full Stack MERN Developer.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#07191E",
+  "theme_color": "#07191E",
+  "icons": [
+    {
+      "src": "/portfolio_icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/portfolio_icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

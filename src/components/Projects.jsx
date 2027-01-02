@@ -68,10 +68,10 @@ export default function Projects() {
               <img src={project.image} alt={project.title} loading="lazy" />
               <div className="project-overlay">
                 <div className="project-links">
-                  <a href={String(project.github)} target="_blank" className="project-link" title="View Code">
+                  <a href={String(project.github)} target="_blank" rel="noopener noreferrer" className="project-link" title="View Code">
                     <i className="fab fa-github" />
                   </a>{" "}
-                  <a href={project.demo} target="_blank" className="project-link" title="Live Demo">
+                  <a href={project.demo} target="_blank" rel="noopener noreferrer" className="project-link" title="Live Demo">
                     <i className="fas fa-external-link-alt" />
                   </a>
                 </div>

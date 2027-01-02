@@ -89,7 +89,7 @@ export default function Contact() {
                       WhatsApp
                     </span>
                     {" "}
-                    <a href="https://wa.me/923315348543" target="_blank">
+                    <a href="https://wa.me/923315348543" target="_blank" rel="noopener noreferrer">
                       +92 331 534 8543
                     </a>
                     {" "}
@@ -145,13 +145,13 @@ export default function Contact() {
               {" "}
               <div className="contact-social">
                 {" "}
-                <a href="https://github.com/fawad-kahn" target="_blank" className="social-btn" title="GitHub">
+                <a href="https://github.com/fawad-kahn" target="_blank" rel="noopener noreferrer" className="social-btn" title="GitHub">
                   {" "}
                   <i className="fab fa-github" />
                   {" "}
                 </a>
                 {" "}
-                <a href="https://www.linkedin.com/in/fawad-kahn/" target="_blank" className="social-btn" title="LinkedIn">
+                <a href="https://www.linkedin.com/in/fawad-kahn/" target="_blank" rel="noopener noreferrer" className="social-btn" title="LinkedIn">
                   {" "}
                   <i className="fab fa-linkedin-in" />
                   {" "}
@@ -163,7 +163,7 @@ export default function Contact() {
                   {" "}
                 </a>
                 {" "}
-                <a href="https://wa.me/923315348543" target="_blank" className="social-btn" title="WhatsApp">
+                <a href="https://wa.me/923315348543" target="_blank" rel="noopener noreferrer" className="social-btn" title="WhatsApp">
                   {" "}
                   <i className="fab fa-whatsapp" />
                   {" "}

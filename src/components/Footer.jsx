@@ -33,11 +33,11 @@ export default function Footer() {
               {" "}
               <div className="footer-social">
                 {" "}
-                <a href="https://github.com/fawad-kahn" target="_blank">
+                <a href="https://github.com/fawad-kahn" target="_blank" rel="noopener noreferrer">
                   <i className="fab fa-github" />
                 </a>
                 {" "}
-                <a href="https://www.linkedin.com/in/fawad-kahn/" target="_blank">
+                <a href="https://www.linkedin.com/in/fawad-kahn/" target="_blank" rel="noopener noreferrer">
                   <i className="fab fa-linkedin-in" />
                 </a>
                 {" "}
@@ -45,7 +45,7 @@ export default function Footer() {
                   <i className="fas fa-envelope" />
                 </a>
                 {" "}
-                <a href="https://wa.me/923315348543" target="_blank">
+                <a href="https://wa.me/923315348543" target="_blank" rel="noopener noreferrer">
                   <i className="fab fa-whatsapp" />
                 </a>
                 {" "}
@@ -153,7 +153,7 @@ export default function Footer() {
                   {" "}
                   <i className="fab fa-whatsapp" />
                   {" "}
-                  <a href="https://wa.me/923315348543" target="_blank">
+                  <a href="https://wa.me/923315348543" target="_blank" rel="noopener noreferrer">
                     +92 331 534 8543
                   </a>
                   {" "}

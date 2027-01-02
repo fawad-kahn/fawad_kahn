@@ -119,32 +119,16 @@
     content="Fawad Khan - Full Stack MERN Developer Portfolio"
   />
 
-  <link
-    rel="icon"
-    type="image/png"
-    href="/portfolio_icon.png"
-  />
+  <!-- Favicon + manifest. portfolio_icon.png is 512x512;
+       browsers scale it for 16/32/180/192. Generated size
+       files are also available to drop into public/. -->
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="512x512" href="/portfolio_icon.png" />
+  <link rel="apple-touch-icon" sizes="512x512" href="/portfolio_icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
 
-  <link
-    rel="apple-touch-icon"
-    href="/portfolio_icon.png"
-  />
-
-  <link
-    rel="preconnect"
-    href="https://fonts.googleapis.com"
-  />
-
-  <link
-    rel="preconnect"
-    href="https://fonts.gstatic.com"
-    crossorigin
-  />
-
-  <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap"
-    rel="stylesheet"
-  />
+  <!-- Local fonts via Fontsource (imported in src/main.jsx);
+       Google Fonts links removed. -->
 
   <link
     rel="stylesheet"
@@ -177,7 +161,11 @@
     "address": {
       "@type": "PostalAddress",
       "addressCountry": "PK"
-    }
+    },
+    "sameAs": [
+      "https://github.com/fawad-kahn",
+      "https://www.linkedin.com/in/fawad-kahn"
+    ]
   }
   </script>
 
