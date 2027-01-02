@@ -1,0 +1,10 @@
+[33mcommit 2dfb1fe0a1900ad4746e7ab8bb93abcf90bcb40a[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m
+Author: Fawad Khan <ifawadkahn@gmail.com>
+Date:   Sat Jan 2 12:33:04 2027 +0500
+
+    Fix WhatsApp OG preview and Google favicon: build-time optimized 1200x630 og-image-v2 under 600KB and PNG favicon set
+
+ index.html                  | 21 [32m++++++++++++[m[31m---------[m
+ package.json                |  6 [32m++++[m[31m--[m
+ scripts/optimize-images.mjs | 22 [32m++++++++++++++++++++++[m
+ 3 files changed, 38 insertions(+), 11 deletions(-)
