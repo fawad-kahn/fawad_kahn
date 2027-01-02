@@ -2111,3 +2111,55 @@ section {
         display: none !important;
     }
 }
+
+/* ============================================================
+   Mobile contact alignment fix (2027-01-02)
+   Contact cards were shifted right / cut off on small screens:
+   grid column could overflow and AOS fade-left/right transforms
+   pushed cards sideways. Keep both cards centered full-width.
+   ============================================================ */
+@media (max-width: 992px) {
+    .contact-content {
+        grid-template-columns: minmax(0, 1fr);
+        width: 100%;
+    }
+
+    .contact-info,
+    .contact-card,
+    .contact-form-wrapper {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        margin-inline: auto;
+    }
+}
+
+@media (max-width: 768px) {
+    .container {
+        padding: 0 1.25rem;
+    }
+
+    .contact-card,
+    .contact-form-wrapper {
+        padding: 1.5rem;
+    }
+
+    /* No sideways slide-in on mobile: fade up only, so cards
+       stay exactly centered before and after animating. */
+    [data-aos="fade-left"],
+    [data-aos="fade-right"] {
+        transform: translateY(30px);
+    }
+
+    [data-aos="fade-left"].aos-animate,
+    [data-aos="fade-right"].aos-animate {
+        transform: translateY(0);
+    }
+
+    .form-group input,
+    .form-group textarea,
+    .form-group select {
+        min-width: 0;
+        max-width: 100%;
+    }
+}
